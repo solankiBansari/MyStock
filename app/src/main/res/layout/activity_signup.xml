@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundColor">
+
+    <!-- Uniform Background Image -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/inventory"
+        android:alpha="0.05" />
+
+    <!-- SIGNUP UI -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:scrollbarThumbVertical="@null">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="32dp">
+
+            <ImageView
+                android:layout_width="250dp"
+                android:layout_height="250dp"
+                android:src="@drawable/logo_mystock"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Create Account"
+                android:textColor="@color/textPrimary"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:letterSpacing="-0.02"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Join MyStock to manage your business"
+                android:textColor="@color/textSecondary"
+                android:textSize="15sp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="24dp"
+                android:gravity="center"/>
+
+            <!-- Profile Image Selection -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardSignupProfileImage"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="55dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/white">
+
+                <ImageView
+                    android:id="@+id/ivSignupProfileImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:src="@android:drawable/ic_menu_camera"
+                    android:padding="35dp"
+                    app:tint="@color/textMuted" />
+            </androidx.cardview.widget.CardView>
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="Full Name"
+                android:textColor="@color/textPrimary"
+                android:textColorHint="@color/textMuted"
+                android:background="@drawable/edit_text_bg_light"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="12dp"
+                android:textSize="15sp"
+                android:inputType="textPersonName"/>
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="Email Address"
+                android:textColor="@color/textPrimary"
+                android:textColorHint="@color/textMuted"
+                android:background="@drawable/edit_text_bg_light"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="12dp"
+                android:textSize="15sp"
+                android:inputType="textEmailAddress"/>
+
+            <EditText
+                android:id="@+id/etUsername"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="Username"
+                android:textColor="@color/textPrimary"
+                android:textColorHint="@color/textMuted"
+                android:background="@drawable/edit_text_bg_light"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="12dp"
+                android:textSize="15sp"
+                android:inputType="text"/>
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:textColor="@color/textPrimary"
+                android:textColorHint="@color/textMuted"
+                android:background="@drawable/edit_text_bg_light"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="24dp"
+                android:textSize="15sp"/>
+
+            <Button
+                android:id="@+id/btnSignup"
+                style="@style/ActionButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="GET STARTED"
+                android:backgroundTint="@color/primaryColor"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

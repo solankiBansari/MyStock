@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="DimGray">#696969</color>
+
+    <!-- Professional Dark Theme Palette -->
+    <color name="primaryColor">#6366F1</color> 
+    <color name="primaryVariant">#4F46E5</color>
+    <color name="secondaryColor">#3B82F6</color>
+    <color name="accentColor">#F59E0B</color>
+    
+    <color name="successColor">#22C55E</color>
+    <color name="warningColor">#F59E0B</color>
+    <color name="errorColor">#EF4444</color>
+    
+    <!-- Backgrounds & Surfaces -->
+    <color name="backgroundColor">#09090B</color> 
+    <color name="cardBackground">#18181B</color>
+    <color name="surfaceColor">#18181B</color>
+    <color name="dividerColor">#33FFFFFF</color>
+    
+    <!-- Text Hierarchy -->
+    <color name="textPrimary">#F8FAFC</color> 
+    <color name="textSecondary">#94A3B8</color> 
+    <color name="textMuted">#64748B</color>
+    
+    <!-- Status Tints for Dark Mode -->
+    <color name="softBlue">#1A3B82F6</color> 
+    <color name="softGreen">#1A22C55E</color> 
+    <color name="softRed">#1AEF4444</color> 
+    <color name="softAmber">#1AF59E0B</color>
+    <color name="glassWhite">#1AFFFFFF</color>
+    <color name="glassWhiteHeavy">#33FFFFFF</color>
+    
+    <!-- Theme Palette Compatibility -->
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="onTertiary">#FFFFFF</color>
+</resources>
